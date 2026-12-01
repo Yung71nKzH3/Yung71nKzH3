@@ -1,11 +1,11 @@
 # Welcome! I'm Willow
 
 <!-- START_CALENDAR -->
-### 🗓️ Monday, November 30, 2026
-**Today's Holidays:** No major holidays today
+### 🗓️ Tuesday, December 01, 2026
+**Today's Holidays:** World AIDS Day 🎗️
 
 **Year Progress:**
-`▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱ 91.5%`
+`▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱ 91.6%`
 <!-- END_CALENDAR -->
 
 <!-- START_SPOTIFY -->
@@ -30,7 +30,7 @@
 <!-- START_DETAILS -->
 
 This is a dynamic display powered by Python, the `holidays` library, and GitHub Actions.
-**Last updated:** November 30, 2026 at 21:02 UTC
+**Last updated:** December 01, 2026 at 10:32 UTC
 
 <!-- END_DETAILS -->
 </details>
