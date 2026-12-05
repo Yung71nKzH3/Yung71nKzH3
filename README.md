@@ -1,11 +1,11 @@
 # Welcome! I'm Willow
 
 <!-- START_CALENDAR -->
-### 🗓️ Friday, December 04, 2026
-**Today's Holidays:** No major holidays today
+### 🗓️ Saturday, December 05, 2026
+**Today's Holidays:** World Ninja Day 🥷
 
 **Year Progress:**
-`▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱ 92.6%`
+`▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱ 92.7%`
 <!-- END_CALENDAR -->
 
 <!-- START_SPOTIFY -->
@@ -30,7 +30,7 @@
 <!-- START_DETAILS -->
 
 This is a dynamic display powered by Python, the `holidays` library, and GitHub Actions.
-**Last updated:** December 04, 2026 at 23:42 UTC
+**Last updated:** December 05, 2026 at 07:03 UTC
 
 <!-- END_DETAILS -->
 </details>
