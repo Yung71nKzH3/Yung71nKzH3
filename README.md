@@ -2,10 +2,10 @@
 
 <!-- START_CALENDAR -->
 ### 🗓️ Friday, December 25, 2026
-**Today's Holidays:** Christmas 🎄 • Christmas Day
+**Today's Holidays:** Christmas Day • Christmas 🎄
 
 **Year Progress:**
-`▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱ 98.1%`
+`▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱ 98.2%`
 <!-- END_CALENDAR -->
 
 <!-- START_SPOTIFY -->
@@ -30,7 +30,7 @@
 <!-- START_DETAILS -->
 
 This is a dynamic display powered by Python, the `holidays` library, and GitHub Actions.
-**Last updated:** December 25, 2026 at 02:17 UTC
+**Last updated:** December 25, 2026 at 10:04 UTC
 
 <!-- END_DETAILS -->
 </details>
