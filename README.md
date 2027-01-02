@@ -1,11 +1,11 @@
 # Welcome! I'm Willow
 
 <!-- START_CALENDAR -->
-### 🗓️ Friday, January 01, 2027
-**Today's Holidays:** New Year's Day • New Year's Day 🎆
+### 🗓️ Saturday, January 02, 2027
+**Today's Holidays:** No major holidays today
 
 **Year Progress:**
-`▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱ 0.2%`
+`▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱ 0.3%`
 <!-- END_CALENDAR -->
 
 <!-- START_SPOTIFY -->
@@ -30,7 +30,7 @@
 <!-- START_DETAILS -->
 
 This is a dynamic display powered by Python, the `holidays` library, and GitHub Actions.
-**Last updated:** January 01, 2027 at 20:44 UTC
+**Last updated:** January 02, 2027 at 01:52 UTC
 
 <!-- END_DETAILS -->
 </details>
